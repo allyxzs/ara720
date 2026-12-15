@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padaria Trigo Real — pães artesanais</title>
+<meta name="description" content="Padaria artesanal com fermentação natural, pães de longa maturação e encomendas para o café da manhã do bairro.">
+<link rel="stylesheet" href="/css/padaria.css">
+<style>
+  body { font-family: Georgia, serif; margin: 2rem auto; max-width: 44rem; }
+  h1 { color: #7a4a12; }
+</style>
+<script src="/js/encomendas.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Padaria Trigo Real</h1>
+  <p>Fermentação natural desde 1998, forno a lenha e farinha de moinho de pedra.</p>
+</header>
+<main>
+  <section>
+    <h2>Cardápio do dia</h2>
+    <img src="/img/pao-fermentacao.jpg" alt="Pão de fermentação natural recém-saído do forno" width="640" height="420">
+    <p>Hoje tem sourdough, broa de milho e croissant de manteiga.</p>
+    <a href="/cardapio">Ver o cardápio completo</a>
+  </section>
+  <section>
+    <h2>Encomendas</h2>
+    <img src="/img/balcao.jpg" alt="Balcão da padaria com cestos de pães" width="640" height="420">
+    <p>Encomende até as 18h e retire quentinho na manhã seguinte.</p>
+    <a href="/encomendas">Fazer uma encomenda</a>
+    <button type="button" id="btn-horario">Ver horário de funcionamento</button>
+  </section>
+</main>
+<footer>
+  <p>Rua das Flores, 123 — aberto todos os dias das 6h às 20h.</p>
+</footer>
+<script>
+  document.getElementById("btn-horario").addEventListener("click", function () {
+    alert("Aberto todos os dias das 6h às 20h.");
+  });
+</script>
+</body>
+</html>

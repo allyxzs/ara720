@@ -1,0 +1,13 @@
+{
+  "bytesHtml": 60000,
+  "bytesInline": 8192,
+  "estilos": 3,
+  "imagens": 12,
+  "imagensSemAlt": 0,
+  "notaAcessibilidadeMinima": 90,
+  "notaBoasPraticasMinima": 90,
+  "notaPerformanceMinima": 85,
+  "notaSeoMinima": 90,
+  "recursosBloqueantesHead": 2,
+  "scripts": 4
+}

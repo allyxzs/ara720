@@ -1,0 +1,116 @@
+[
+  {
+    "commit": "a1b2c3d",
+    "mensagem": "página inicial pesada",
+    "notas": {
+      "performance": 62,
+      "acessibilidade": 71,
+      "boasPraticas": 78,
+      "seo": 66
+    },
+    "metricas": {
+      "bytesHtml": 184320,
+      "scripts": 9,
+      "estilos": 5,
+      "imagens": 18,
+      "imagensSemAlt": 6,
+      "recursosBloqueantesHead": 7,
+      "bytesInline": 24576
+    }
+  },
+  {
+    "commit": "b2c3d4e",
+    "mensagem": "remove scripts duplicados",
+    "notas": {
+      "performance": 70,
+      "acessibilidade": 74,
+      "boasPraticas": 90,
+      "seo": 72
+    },
+    "metricas": {
+      "bytesHtml": 143360,
+      "scripts": 7,
+      "estilos": 5,
+      "imagens": 12,
+      "imagensSemAlt": 5,
+      "recursosBloqueantesHead": 5,
+      "bytesInline": 18432
+    }
+  },
+  {
+    "commit": "c3d4e5f",
+    "mensagem": "alt nas imagens principais",
+    "notas": {
+      "performance": 76,
+      "acessibilidade": 92,
+      "boasPraticas": 85,
+      "seo": 84
+    },
+    "metricas": {
+      "bytesHtml": 112640,
+      "scripts": 6,
+      "estilos": 3,
+      "imagens": 10,
+      "imagensSemAlt": 1,
+      "recursosBloqueantesHead": 4,
+      "bytesInline": 12288
+    }
+  },
+  {
+    "commit": "d4e5f60",
+    "mensagem": "regressão: banner novo sem otimizar",
+    "notas": {
+      "performance": 60,
+      "acessibilidade": 86,
+      "boasPraticas": 83,
+      "seo": 78
+    },
+    "metricas": {
+      "bytesHtml": 158720,
+      "scripts": 8,
+      "estilos": 3,
+      "imagens": 12,
+      "imagensSemAlt": 2,
+      "recursosBloqueantesHead": 6,
+      "bytesInline": 15360
+    }
+  },
+  {
+    "commit": "e5f6071",
+    "mensagem": "defer nos scripts e CSS enxuto",
+    "notas": {
+      "performance": 89,
+      "acessibilidade": 94,
+      "boasPraticas": 92,
+      "seo": 91
+    },
+    "metricas": {
+      "bytesHtml": 71680,
+      "scripts": 4,
+      "estilos": 2,
+      "imagens": 11,
+      "imagensSemAlt": 0,
+      "recursosBloqueantesHead": 2,
+      "bytesInline": 6144
+    }
+  },
+  {
+    "commit": "f607182",
+    "mensagem": "página enxuta da padaria",
+    "notas": {
+      "performance": 94,
+      "acessibilidade": 100,
+      "boasPraticas": 100,
+      "seo": 100
+    },
+    "metricas": {
+      "bytesHtml": 1646,
+      "scripts": 2,
+      "estilos": 1,
+      "imagens": 2,
+      "imagensSemAlt": 0,
+      "recursosBloqueantesHead": 1,
+      "bytesInline": 242
+    }
+  }
+]
