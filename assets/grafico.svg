@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" role="img" aria-label="Notas por commit">
+<rect width="820" height="420" fill="#14161c"/>
+<text x="56" y="30" font-family="monospace" font-size="17" font-weight="bold" fill="#f1fa8c">ARA 720 · notas por commit</text>
+<text x="56" y="48" font-family="monospace" font-size="11" fill="#9aa3b2">estimativa local do HTML — não é o Lighthouse do Google</text>
+<line x1="56" y1="368" x2="670" y2="368" stroke="#2b2f3a" stroke-width="1"/>
+<text x="48" y="372" text-anchor="end" font-family="monospace" font-size="11" fill="#9aa3b2">0</text>
+<line x1="56" y1="289.5" x2="670" y2="289.5" stroke="#2b2f3a" stroke-width="1"/>
+<text x="48" y="293.5" text-anchor="end" font-family="monospace" font-size="11" fill="#9aa3b2">25</text>
+<line x1="56" y1="211" x2="670" y2="211" stroke="#2b2f3a" stroke-width="1"/>
+<text x="48" y="215" text-anchor="end" font-family="monospace" font-size="11" fill="#9aa3b2">50</text>
+<line x1="56" y1="132.5" x2="670" y2="132.5" stroke="#2b2f3a" stroke-width="1"/>
+<text x="48" y="136.5" text-anchor="end" font-family="monospace" font-size="11" fill="#9aa3b2">75</text>
+<line x1="56" y1="54" x2="670" y2="54" stroke="#2b2f3a" stroke-width="1"/>
+<text x="48" y="58" text-anchor="end" font-family="monospace" font-size="11" fill="#9aa3b2">100</text>
+<line x1="56" y1="101.1" x2="670" y2="101.1" stroke="#ff5964" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="678" y="105.1" font-family="monospace" font-size="11" fill="#ff5964">orçamento ≥ 85</text>
+<text x="56" y="388" text-anchor="middle" font-family="monospace" font-size="11" fill="#c8d0dc">a1b2c3d</text>
+<text x="178.8" y="388" text-anchor="middle" font-family="monospace" font-size="11" fill="#c8d0dc">b2c3d4e</text>
+<text x="301.6" y="388" text-anchor="middle" font-family="monospace" font-size="11" fill="#c8d0dc">c3d4e5f</text>
+<text x="424.4" y="388" text-anchor="middle" font-family="monospace" font-size="11" fill="#c8d0dc">d4e5f60</text>
+<text x="547.2" y="388" text-anchor="middle" font-family="monospace" font-size="11" fill="#c8d0dc">e5f6071</text>
+<text x="670" y="388" text-anchor="middle" font-family="monospace" font-size="11" fill="#c8d0dc">f607182</text>
+<polyline points="56,173.3 178.8,148.2 301.6,129.4 424.4,179.6 547.2,88.5 670,72.8" fill="none" stroke="#e63946" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="56" cy="173.3" r="3.5" fill="#14161c" stroke="#e63946" stroke-width="2"/>
+<circle cx="178.8" cy="148.2" r="3.5" fill="#14161c" stroke="#e63946" stroke-width="2"/>
+<circle cx="301.6" cy="129.4" r="3.5" fill="#14161c" stroke="#e63946" stroke-width="2"/>
+<circle cx="424.4" cy="179.6" r="3.5" fill="#14161c" stroke="#e63946" stroke-width="2"/>
+<circle cx="547.2" cy="88.5" r="3.5" fill="#14161c" stroke="#e63946" stroke-width="2"/>
+<circle cx="670" cy="72.8" r="3.5" fill="#14161c" stroke="#e63946" stroke-width="2"/>
+<text x="678" y="76.8" font-family="monospace" font-size="12" fill="#e63946">performance 94</text>
+<polyline points="56,145.1 178.8,135.6 301.6,79.1 424.4,98 547.2,72.8 670,54" fill="none" stroke="#2a9d8f" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="56" cy="145.1" r="3.5" fill="#14161c" stroke="#2a9d8f" stroke-width="2"/>
+<circle cx="178.8" cy="135.6" r="3.5" fill="#14161c" stroke="#2a9d8f" stroke-width="2"/>
+<circle cx="301.6" cy="79.1" r="3.5" fill="#14161c" stroke="#2a9d8f" stroke-width="2"/>
+<circle cx="424.4" cy="98" r="3.5" fill="#14161c" stroke="#2a9d8f" stroke-width="2"/>
+<circle cx="547.2" cy="72.8" r="3.5" fill="#14161c" stroke="#2a9d8f" stroke-width="2"/>
+<circle cx="670" cy="54" r="3.5" fill="#14161c" stroke="#2a9d8f" stroke-width="2"/>
+<text x="678" y="58" font-family="monospace" font-size="12" fill="#2a9d8f">acessibilidade 100</text>
+<polyline points="56,123.1 178.8,85.4 301.6,101.1 424.4,107.4 547.2,79.1 670,54" fill="none" stroke="#e9c46a" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="56" cy="123.1" r="3.5" fill="#14161c" stroke="#e9c46a" stroke-width="2"/>
+<circle cx="178.8" cy="85.4" r="3.5" fill="#14161c" stroke="#e9c46a" stroke-width="2"/>
+<circle cx="301.6" cy="101.1" r="3.5" fill="#14161c" stroke="#e9c46a" stroke-width="2"/>
+<circle cx="424.4" cy="107.4" r="3.5" fill="#14161c" stroke="#e9c46a" stroke-width="2"/>
+<circle cx="547.2" cy="79.1" r="3.5" fill="#14161c" stroke="#e9c46a" stroke-width="2"/>
+<circle cx="670" cy="54" r="3.5" fill="#14161c" stroke="#e9c46a" stroke-width="2"/>
+<text x="678" y="58" font-family="monospace" font-size="12" fill="#e9c46a">boas práticas 100</text>
+<polyline points="56,160.8 178.8,141.9 301.6,104.2 424.4,123.1 547.2,82.3 670,54" fill="none" stroke="#4cc9f0" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="56" cy="160.8" r="3.5" fill="#14161c" stroke="#4cc9f0" stroke-width="2"/>
+<circle cx="178.8" cy="141.9" r="3.5" fill="#14161c" stroke="#4cc9f0" stroke-width="2"/>
+<circle cx="301.6" cy="104.2" r="3.5" fill="#14161c" stroke="#4cc9f0" stroke-width="2"/>
+<circle cx="424.4" cy="123.1" r="3.5" fill="#14161c" stroke="#4cc9f0" stroke-width="2"/>
+<circle cx="547.2" cy="82.3" r="3.5" fill="#14161c" stroke="#4cc9f0" stroke-width="2"/>
+<circle cx="670" cy="54" r="3.5" fill="#14161c" stroke="#4cc9f0" stroke-width="2"/>
+<text x="678" y="58" font-family="monospace" font-size="12" fill="#4cc9f0">SEO 100</text>
+</svg>
